@@ -1,0 +1,42 @@
+﻿[Script Info]
+; // 此字幕由ChatGPT生成 2026-12-13 12:00:00
+; // 版本: 1.00
+; // 片源：https://www.youtube.com/watch?v=tBGgSMoSPmY
+; // 制作：凝轰
+Title:ポケモンジェネレーションズ エピソード14：凍える世界
+Original Script:ポケモン公式YouTubeチャンネル
+Synch Point:0
+ScriptType:v4.00+
+Collisions:Normal
+PlayResX:854
+PlayResY:480
+Timer:100.0000
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,方正北魏楷书简体,25,&H00FFFFFF,&H00000000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0.00,1,1,3,2,30,30,10,1
+Style: OP,幼圆,13,&H000F0F0F,&HF0000000,&H00FFFFFF,&HF0000000,0,0,0,0,100,100,0,0.00,1,2,0,2,30,30,7,134
+Style: ED,迷你简少儿,15,&H00F5F5F5,&HF0000000,&H000D0D0D,&HF0000000,0,0,0,0,100,100,0,0.00,1,1,0,2,30,30,6,134
+
+[Events]
+Format: Layer, Start, End, Style, Actor, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:47.71,0:00:49.55,Default,,0000,0000,0000,,{\q2\fs25}上钩了 阿克罗玛\N{\fs20}かかったぞ アクロマ
+Dialogue: 0,0:00:51.59,0:00:54.26,Default,,0000,0000,0000,,{\q2\fs25}双斧战龙 龙尾\N{\fs20}オノノクス ドラゴンテール
+Dialogue: 0,0:01:24.00,0:01:25.92,Default,,0000,0000,0000,,{\q2\fs25}果然很强\N{\fs20}さすが 強い
+Dialogue: 0,0:01:26.17,0:01:28.50,Default,,0000,0000,0000,,{\q2\fs25}竟然不把冰放在眼里吗\N{\fs20}氷を物ともせぬか
+Dialogue: 0,0:01:39.35,0:01:42.35,Default,,0000,0000,0000,,{\q2\fs25}酋雷姆炮 准备发射\N{\fs20}キュレム砲 発射準備
+Dialogue: 0,0:01:44.61,0:01:47.98,Default,,0000,0000,0000,,{\q2\fs25}这的确是毫无慈悲的做法 不过\N{\fs20}誠に無慈悲なやり方ではありますが
+Dialogue: 0,0:01:47.98,0:01:52.03,Default,,0000,0000,0000,,{\q2\fs25}酋雷姆啊 我将凭借这股科学力量\N{\fs20}キュレムよ 私がこの科学力をもって
+Dialogue: 0,0:01:52.45,0:01:55.28,Default,,0000,0000,0000,,{\q2\fs25}把你的全部力量激发出来给你看\N{\fs20}あなたの全てを引き出してみせましょう
+Dialogue: 0,0:02:10.76,0:02:12.55,Default,,0000,0000,0000,,{\q2\fs25}酋雷姆炮 发射\N{\fs20}キュレム砲 発射
+Dialogue: 0,0:02:30.78,0:02:33.86,Default,,0000,0000,0000,,{\q2\fs25}正是这种寒冷 才有活着的实感\N{\fs20}この寒さこそ 生きている実感
+Dialogue: 0,0:02:33.86,0:02:36.74,Default,,0000,0000,0000,,{\q2\fs25}是我自身存在的证明\N{\fs20}私という存在の証明
+Dialogue: 0,0:02:40.12,0:02:44.91,Default,,0000,0000,0000,,{\q2\fs25}夏卡大人 把基因之楔交给我吧\N{\fs20}シャガ殿 そのいでんしのくさびを渡してもらおうか
+Dialogue: 0,0:02:44.92,0:02:46.62,Default,,0000,0000,0000,,{\q2\fs25}否则的话……\N{\fs20}さもなくば……
+Dialogue: 0,0:02:46.63,0:02:48.67,Default,,0000,0000,0000,,{\q2\fs25}这就是你们的目的啊\N{\fs20}それが狙いか
+Dialogue: 0,0:02:53.05,0:02:58.09,Default,,0000,0000,0000,,{\q2\fs25}酋雷姆啊 你的力量应该不止这种程度\N{\fs20}キュレムよ あなたの力はこんなものではないはず
+Dialogue: 0,0:03:00.31,0:03:03.02,Default,,0000,0000,0000,,{\q2\fs25}就请你超越极限吧\N{\fs20}限界を超えてもらいますよ
+Dialogue: 0,0:03:36.76,0:03:39.43,Default,,0000,0000,0000,,{\q2\fs25}这就是基因之楔\N{\fs20}これがいでんしのくさび
+Dialogue: 0,0:03:39.43,0:03:41.80,Default,,0000,0000,0000,,{\q2\fs25}作战成功了\N{\fs20}作戦は成功だ
+Dialogue: 0,0:03:41.81,0:03:43.64,Default,,0000,0000,0000,,{\q2\fs25}我也很满意啊\N{\fs20}私も満足ですよ
+Dialogue: 0,0:03:44.31,0:03:45.93,Default,,0000,0000,0000,,{\q2\fs25}我们返回吧\N{\fs20}帰還しましょう
